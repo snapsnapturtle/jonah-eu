@@ -8,5 +8,6 @@
   },
   "routes": [{ "pattern": "www.jonah.eu", "custom_domain": true }],
   "workers_dev": true,
+  "previews": {},
   "preview_urls": true,
 }
