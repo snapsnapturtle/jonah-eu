@@ -22,7 +22,7 @@ export default function Header() {
             className="hover:no-underline special"
             viewTransition={{ types: ["fade"] }}
           >
-            jonah.ml
+            jonah.eu
           </Link>
         </div>
         <div className="flex flex-row">
