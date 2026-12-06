@@ -27,7 +27,7 @@ export default function Header() {
         </div>
         <div className="flex flex-row">
           <HeaderLink to="/">Home</HeaderLink>
-          <HeaderLink to="/thoughts">Blog</HeaderLink>
+          <HeaderLink to="/projects">Projects</HeaderLink>
         </div>
       </nav>
     </header>
